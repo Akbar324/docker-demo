@@ -1,2 +1,119 @@
-<h1> Welcome to the World of NGINX </h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akbar DevOps Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .gradient-bg {
+            background: linear-gradient(135deg, #0f172a, #1e293b, #0ea5e9);
+        }
+        .glass {
+            backdrop-filter: blur(15px);
+            background: rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="gradient-bg text-white">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center p-6">
+        <h1 class="text-2xl font-bold">🚀 Akbar DevOps</h1>
+        <div class="space-x-6 hidden md:block">
+            <a href="#about" class="hover:text-sky-400 transition">About</a>
+            <a href="#skills" class="hover:text-sky-400 transition">Skills</a>
+            <a href="#projects" class="hover:text-sky-400 transition">Projects</a>
+            <a href="#contact" class="hover:text-sky-400 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="text-center py-20 px-6">
+        <h2 class="text-5xl font-bold mb-6">Cloud & DevOps Engineer</h2>
+        <p class="text-lg text-gray-300 max-w-2xl mx-auto">
+            Building scalable, secure, and automated cloud infrastructure using AWS, Docker, Terraform, and CI/CD pipelines.
+        </p>
+        <div class="mt-8">
+            <a href="#projects" class="bg-sky-500 hover:bg-sky-600 px-8 py-3 rounded-full text-lg font-semibold transition shadow-lg">
+                View My Projects
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-6">
+        <div class="max-w-4xl mx-auto glass p-10 rounded-2xl shadow-xl">
+            <h3 class="text-3xl font-bold mb-4 text-sky-400">About Me</h3>
+            <p class="text-gray-300 leading-relaxed">
+                I am a DevOps enthusiast focused on AWS cloud architecture, containerization, and automation. 
+                I build CI/CD pipelines, deploy scalable infrastructure using Terraform, and monitor production systems using CloudWatch.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 px-6">
+        <h3 class="text-3xl font-bold text-center mb-12 text-sky-400">Technical Skills</h3>
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <div class="glass p-8 rounded-xl text-center">
+                <h4 class="text-xl font-semibold mb-4">Cloud</h4>
+                <p class="text-gray-300">AWS (EC2, S3, RDS, ECS, IAM, VPC)</p>
+            </div>
+            <div class="glass p-8 rounded-xl text-center">
+                <h4 class="text-xl font-semibold mb-4">DevOps Tools</h4>
+                <p class="text-gray-300">Docker, Terraform, GitHub Actions</p>
+            </div>
+            <div class="glass p-8 rounded-xl text-center">
+                <h4 class="text-xl font-semibold mb-4">Monitoring</h4>
+                <p class="text-gray-300">CloudWatch, Logs, Auto Scaling</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 px-6">
+        <h3 class="text-3xl font-bold text-center mb-12 text-sky-400">Projects</h3>
+        <div class="grid md:grid-cols-2 gap-10 max-w-6xl mx-auto">
+            <div class="glass p-8 rounded-xl shadow-lg">
+                <h4 class="text-xl font-semibold mb-3">CI/CD Pipeline Project</h4>
+                <p class="text-gray-300 mb-4">
+                    Automated Docker build and deployment to AWS ECS using GitHub Actions.
+                </p>
+                <button class="bg-sky-500 px-5 py-2 rounded-lg hover:bg-sky-600 transition">
+                    View Details
+                </button>
+            </div>
+            <div class="glass p-8 rounded-xl shadow-lg">
+                <h4 class="text-xl font-semibold mb-3">Terraform Infrastructure</h4>
+                <p class="text-gray-300 mb-4">
+                    Provisioned VPC, ECS, RDS, and ALB using Infrastructure as Code.
+                </p>
+                <button class="bg-sky-500 px-5 py-2 rounded-lg hover:bg-sky-600 transition">
+                    View Details
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 px-6 text-center">
+        <h3 class="text-3xl font-bold mb-6 text-sky-400">Get In Touch</h3>
+        <p class="text-gray-300 mb-6">
+            Interested in collaboration or hiring? Let’s build scalable cloud systems together.
+        </p>
+        <a href="mailto:your-email@example.com" class="bg-sky-500 px-8 py-3 rounded-full hover:bg-sky-600 transition">
+            Contact Me
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-6 border-t border-gray-700 mt-10">
+        <p class="text-gray-400">© 2026 Akbar DevOps Portfolio | Built with ❤️ using DevOps principles</p>
+    </footer>
+
+</body>
+</html>
 
